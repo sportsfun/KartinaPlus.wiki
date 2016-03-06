@@ -5,7 +5,7 @@
 
 Страница находится в разработке. В вики должны быть отражены моменты инсталляции, настройки листов (EDEM.TV ключа, торрент.тв) и использование виджета, а также специфические нюансы для каждой модели телевизора.
 
-Текущая версия виджета - 2.0 ([KartinaPlus 2.0](https://www.dropbox.com/s/m1e6u0cwo8anrw5/KartinaPlus.zip?dl=0))
+Текущая версия виджета - 2.0 ([KartinaPlus 2.1](https://www.dropbox.com/s/m1e6u0cwo8anrw5/KartinaPlus.zip?dl=0))
 
 ### Возможности: 
 
@@ -49,4 +49,3 @@
 ## Вариант 2
 
 Используем программу от [Smart TV Home](http://smart-tv-home.ru/) и инсталлируем наш виджет ([KartinaPlus 2.0](https://www.dropbox.com/s/m1e6u0cwo8anrw5/KartinaPlus.zip?dl=0)) согласно инструкции на сайте http://smart-tv-home.ru/
-
